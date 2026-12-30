@@ -1,0 +1,28 @@
+<!DOCTYPE html> 
+<html>
+    <head>
+        <link rel="stylesheet" href="basketball.css">
+    </head>
+    <body>
+        <div class="container">
+            <div class="home">
+                <h2>Home</h2>
+                <h1 id="home-score">0</h1>
+                    <button id="add1-home" onclick="addhome(1)">+1</button>
+                    <button id="add2-home" onclick="addhome(2)">+2</button>
+                    <button id="add3-home" onclick="addhome(3)">+3</button>
+            </div>
+            <div class="guest">
+                <h2>Guest</h2>
+                <h1 id="guest-score">0</h1>
+                    
+                    <button id="add1-guest" onclick="addguest(1)">+1</button>
+                    <button id="add2-guest" onclick="addguest(2)">+2</button>
+                    <button id="add3-guest" onclick="addguest(3)">+3</button>
+            </div>
+            <button class="new-game" onclick="newgame()">New Game</button>
+        </div>
+                <script src="basketball.js"></script>
+
+    </body>
+</html>

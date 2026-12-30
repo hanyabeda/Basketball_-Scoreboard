@@ -31,6 +31,10 @@ The project allows users to track scores for two teams: Home and Guest.
 * script.js
 * screenshot.png
 
+## 📸 Preview
+
+![basketball_-scoreboard](Screenshot.png)
+
 👨‍💻 Author
 
 Hany Mohamed Ebeda
